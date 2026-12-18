@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Marco Hansell</title>
+<!-- ============================================================
+     WHERE THE QR CODE GOES. Change only the address after "url=".
+     ============================================================ -->
+<meta http-equiv="refresh" content="0; url=https://www.instagram.com/mhansell/">
+<style>body{font:18px/1.5 -apple-system,Helvetica,Arial,sans-serif;background:#17152E;color:#EFE8DC;display:grid;place-items:center;min-height:100vh;margin:0}a{color:#EFE8DC}</style>
+</head>
+<body>
+<p>Taking you there... <a id="go" href="#">Tap here if nothing happens.</a></p>
+<script>
+  var dest = document.querySelector('meta[http-equiv="refresh"]').content.split('url=')[1];
+  document.getElementById('go').href = dest;
+  location.replace(dest);
+</script>
+</body>
+</html>
